@@ -1,6 +1,6 @@
 cask "repods" do
-  version "1.0.0"
-  sha256 "612a679a8f16853f0f919dab9aad095a0e9942561607cd929ee3b3a2e92e239c"
+  version "1.1.0"
+  sha256 "938b8c35e09c8921c07feefedd36f689012ded9c044a4765681450c3ee5a5fca"
 
   url "https://github.com/efficient-owl/repods/releases/download/v#{version}/RePods-#{version}-arm64.dmg"
   name "RePods"
